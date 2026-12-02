@@ -1,10 +1,10 @@
 ---
 author: Diego Alducin, Ph.D.
-pubDatetime: 2026-12-02T16:06:02Z
+pubDatetime: 2026-12-02T16:08:09Z
 title: "On Tokens"
 slug: on-tokens
 featured: false
-draft: true
+draft: false
 tags:
   - ai
   - llm
