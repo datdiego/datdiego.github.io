@@ -6,12 +6,11 @@ slug: ai-advances-week-november-30
 featured: false
 draft: true
 tags:
-  - ai
   - ai-news
   - ai-safety
   - agents
-  - security
-description: "My talking points on this week's AI news: pacing the frontier, honeytokens for agents, CellGemma, agent memory and private inference."
+  - weekly-recap
+description: "My talking points for this week's AI news: Amodei on pacing the frontier, honeytokens for agents, CellGemma, agent memory and encrypted LLMs."
 ---
 
 Source: TLDR AI issues from 2026-11-30 to 2026-12-04. Talking points only, not a word-for-word script. Model releases are not in this video. They go in other videos.
@@ -104,3 +103,8 @@ Support: [AWS MadPot report](https://www.aboutamazon.com/news/aws/aws-madpot-ai-
 
 - Ask viewers to subscribe.
 - Point to the next AI learning video.
+
+## Notes from reading
+
+1. Amodei
+   1. that companies institute embedded evaluators with employee-like access;
